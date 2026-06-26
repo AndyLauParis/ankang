@@ -1,0 +1,13 @@
+{
+  "build": {
+    "command": "npm install && npm run build",
+    "publishDir": "dist"
+  },
+  "run": {
+    "command": "node dist/index.js",
+    "env": {
+      "PORT": "10000",
+      "NODE_ENV": "production"
+    }
+  }
+}

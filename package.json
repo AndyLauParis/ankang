@@ -1,0 +1,19 @@
+{
+  "name": "ankangshou",
+  "version": "0.0.0",
+  "private": true,
+  "description": "安康守 — 独居老人安全守护系统",
+  "workspaces": [
+    "backend",
+    "web-admin",
+    "web-family"
+  ],
+  "scripts": {
+    "dev:backend": "pnpm --filter backend dev",
+    "dev:admin": "pnpm --filter web-admin dev",
+    "dev:family": "pnpm --filter web-family dev",
+    "build": "pnpm -r build",
+    "db:seed": "pnpm --filter backend db:seed"
+  },
+  "packageManager": "pnpm@9.0.0"
+}
